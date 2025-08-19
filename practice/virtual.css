@@ -1,0 +1,190 @@
+ *{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #121212;
+}
+nav{
+    display: flex;
+    padding: 0 50px;
+    font-family: Arial, Helvetica, sans-serif;   
+    justify-content: space-between;
+    align-items: center;
+    background-color: #121212;
+    height: 60px;
+    color: white;
+    border-width: 1px;
+    border-style: solid;
+    border-width: 0 0 1px 0;
+    border-color: #353030;
+    position: sticky;
+    top: 0;
+}
+.logo{
+    display: flex;
+    align-items: center;
+
+}
+.logo img{
+    width: 40px;
+    margin-right: 10px;
+}
+li{
+    display: inline-flex;
+    margin-right: 40px;
+    font-size: 15px;
+}
+button{ 
+    padding: 10px;
+    border-radius: 5px;
+    border:  solid;
+    margin-left: 40px;
+}
+.sign{
+    background-color: #121212;
+    color: white;
+    border-color: white;
+    border: 1px solid white ;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+.create{
+    background-color: #D65C15;
+    color: white;
+    border: 1px solid #D65C15;
+    word-spacing: 1px;
+    font-size: 16px;
+}
+.talk{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 65px;
+}
+.wayne h1{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white; 
+    letter-spacing: 2px;
+    text-align: center;
+}
+span{
+    color: #A23913;
+}
+.Emp p{
+    color: gray;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 40px;
+    text-align: center;
+}
+.button{
+    margin-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.button .free{
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: white;
+    background-color: #A23913;
+    border: 1px solid #A23913;
+}
+.docu{
+    background-color: #121212;
+    color: white;
+    border: 1px solid white;
+    letter-spacing: 1px;
+    font-size: 16px;
+    font-weight: 700;
+}
+.video{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+video{
+    pointer-events: none;
+    height: fit-content;
+    border: solid 1px #D65C15;
+    border-radius: 10px;
+}
+.feature{
+
+}
+.build{
+    justify-content: center;
+    text-align: center;
+    margin-top: 80px;
+}
+.build button{
+    padding: 2px;
+    border-radius: 10px;
+    border: 1px solid #171717;
+    color: #D65C15;
+    background-color: #171717;
+    font-weight: bold;
+}
+.build h1{
+    margin: 100px 0;
+    font-size: 55px;
+    color: white;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.easy{
+    padding: 0 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    /* border: 1px solid blue; */
+}
+.drag{
+    display: flex;
+    color: white;
+    /* padding: 0 50px; */
+    border: solid 1px #121212;
+    width: 25%;
+    height: 250px;
+    /* display: grid; */
+    /* grid-template-columns: 80px 1fr; */
+}
+.icon{
+    margin-right: 20px;
+
+}
+.icon img{
+    border-radius: 100%;
+    width: 40px;
+    color: #A23913;
+}
+.story p{
+     margin-top: 30px;
+     letter-spacing: 1px;
+    color: gray;
+}
+.acce{
+    padding: 0 40px 0 70px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ace{
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #353030;
+    border-width: 1px 0 0 0;
+    padding: 60px 0 0;
+}
+.ace h1{
+    font-size: 55px;
+    letter-spacing: 2px;
+    color: white;
+}
+.flow img{
+    width: 600px;
+}

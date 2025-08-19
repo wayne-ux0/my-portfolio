@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #000020;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+.container{
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    border: 3px solid white;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    transform: rotate(90deg);
+    transition: 1s ;
+    /* animation: idamu 1s  linear; */
+}
+@keyframes idamu {
+    0%{ 
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(90deg);
+    }
+}
+.box{
+    border: white solid 2px;
+    min-width: 96px;
+    height: 100p
+}
+.one{
+    background-color: blue;
+}
+.two{
+    background-color: red;
+}
+.three{
+    background-color: red;
+}
+.four{
+    background-color: blue;
+}

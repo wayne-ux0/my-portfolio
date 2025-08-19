@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    width: 100%;
+}
+
+.container .caro{
+    width: 65%;
+    display: flex;
+    margin-right: 40px;
+}
+
+.caro button{
+    height: fit-content;
+    margin: auto 0;
+    border-radius: 100%;
+    border: 1px black solid;
+    height: 25px;
+    width: 25px;
+    cursor: pointer;
+}
+
+.scroll-contain{
+    width: 100%;
+    position: relative;
+    overflow: scroll;
+    margin: auto 10px;
+}
+
+.scroll-contain::-webkit-scrollbar{
+    display: none;
+}
+
+.the-scroll{
+    display: flex;
+    transition: .5s ease;
+}
+.the-scroll .one-icon{
+    margin: 0 10px;
+}
+
+
+.faq{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: fit-content;
+    padding: 50px 0;
+    background: cyan;
+}
+.faq-container{
+    background: white;
+    border-radius: 10px;
+    width: 400px;
+    padding: 40px;
+    margin: 25px 0;
+}
+
+.the-faq {
+    position: relative;
+}
+
+.the-faq h2{
+    padding: 20px 0;
+}
+
+.the-faq input[type="checkbox"]{
+    display: none;
+}
+
+.the-faq label{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: 2px solid black;
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: bold;
+    transform: rotate(90deg);
+}
+
+.the-faq .details{
+    height: 0;
+    overflow: hidden;
+    transition: .5s;
+}
+
+.the-faq input:checked ~ .details{
+    height: fit-content;
+}

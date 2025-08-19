@@ -1,0 +1,110 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+section {
+  /* width: 100vw; */
+  height: 100vh;
+  background: url(./images/background-imag.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 50px;
+
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.first {
+  /* background-color: red; */
+  width: 50%;
+  color: #fff;
+}
+.first h1 {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.first h2 {
+  font-size: 70px;
+  font-weight: 400;
+  margin-top: 100px;
+  line-height: 80px;
+}
+
+.first p {
+  margin-top: 50px;
+}
+
+.first div {
+  margin-top: 50px;
+  display: flex;
+  gap: 50px;
+}
+
+.first div button {
+  padding: 20px 50px;
+  border: none;
+  border-radius: 40px;
+  font-size: 20px;
+}
+#button1 {
+  background-color: #96d0ed;
+  color: #fff;
+}
+#button2 {
+  border: 5px solid #96d0ed;
+  background: transparent;
+  color: #96d0ed;
+}
+
+.second {
+  width: 50%;
+  /* background-color: red; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.second form {
+  width: 70%;
+  background-color: #ffffff77;
+  padding: 30px 40px;
+  border-radius: 40px;
+}
+
+form h1 {
+  text-align: center;
+  color: #fff;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  outline: none;
+  width: 90%;
+  margin-bottom: 10px;
+  border: none;
+}
+form button {
+  width: 99%;
+  padding: 20px;
+  background-color: #96d0ed;
+  border: none;
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+}
+form h3 {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 300;
+  color: white;
+}

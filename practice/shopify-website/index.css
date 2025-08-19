@@ -1,0 +1,91 @@
+.header {
+  display: flex;
+}
+.header-texts {
+  margin: auto 0;
+}
+
+.body{
+  background-color: rgb(235, 230, 230);
+}
+.Shades {
+  margin-right: 130px;
+  margin-left: 70px;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: Arial;
+}
+l1{
+  margin-right: 15px;
+  font-family: Arial;
+}
+.buttonA {
+  margin-left: 400px;
+  border-color: rgb(115, 115, 230);
+  color: rgb(115, 115, 230);
+  border-width: 1px;
+  border-radius: 3px;
+}
+.buttonA:hover{
+  background-color: rgb(115, 115, 230);
+  color: white;
+}
+.paragraph {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial;
+  font-size: 10px;
+  color: gray;
+}
+.paragraphb {
+  text-align: center;
+  font-family: Arial;
+  font-size: 40px;
+  margin-top: 5px;
+}
+.paragraphc {
+  text-align: center;
+  font-family: Arial;
+  font-size: 12px;
+  color: gray;
+}
+.input {
+  text-align: center;
+}
+.email {
+  height: 35px;
+  border: none;q
+  border-radius: 2px;
+}
+.subscribe {
+  height: 37px;
+  background-color: red;
+  width: 150px;
+  border: none;
+  border-radius: 2px;
+}
+.paragraphd {
+  text-align: center;
+  font-family: Arial;
+  font-size: 10px;
+  color: gray;
+}
+.end {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.firstP {
+  margin-left: 70px;
+}
+.thirdP {
+  margin-right: 70px;
+}
+h3 {
+  font-family: arial;
+  font-size: 20px;
+}
+.input input::placeholder{
+  padding-left: 7px;
+}

@@ -1,0 +1,442 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 30px 0;
+    font-family: sans-serif;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    position: sticky;     
+    padding: 15px 40px;
+    top: 0;
+    background-color: white;
+    z-index: 9999;
+}
+.left img{
+    width: 100px;
+    cursor: pointer;
+}
+.center{
+    position: relative;
+    cursor: pointer;
+}
+.center input{
+   padding: 12px;
+   width: 300px;
+   border-radius: 20px;
+   border: none;
+   box-shadow: 1px 1px 1px gray, -1px -1px 1px gray;
+   outline: none;
+   cursor: pointer;
+}
+.center input::placeholder{
+    padding-left: 170px;
+    font-weight: bold;
+}
+.center label,
+.center button{
+    position: absolute;
+    cursor: pointer;
+}
+.center label{
+    top: 5px;
+    left: 90px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid;
+    border-bottom: none;
+    border-top: none;
+    padding: 5px 10px;
+    border-color: gray;
+}
+.center button{
+    border: none;
+    background-color: white;
+    left: 20px;
+    top: 9px;
+    font-weight: bold;
+}
+.center:focus + button{
+    
+    top: 0;
+}
+.searchy{
+    position: absolute;
+    right: 10px;
+    top: 3px;
+    border: solid 1px #ff385c;
+    padding: 6px;
+    border-radius: 100%;
+    background-color: #ff385c;
+    color: white;
+}
+.right{
+    display: flex;
+    font-weight: bold;
+    gap: 30px;
+    cursor: pointer;   
+}
+.users{
+    margin-top: 11px;
+    gap: 30px;
+    display: flex;
+} 
+.right button{
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: white;
+    border: 1px solid gray;
+    gap: 30px;
+    cursor: pointer;  
+}
+.right button:hover{
+    box-shadow: 1px 1px 1px gray, -1px -1px 1px gray;
+}
+hr{
+    /* position: absolute; */
+    width: 100%;
+}
+.icon{
+    display: flex;
+    width: 100%;
+    margin: 15px 0 0 30px;
+    top: 80px;
+    background-color: white;
+}
+.caro{
+    display: flex;
+    width: 65%;
+}
+.caro button{
+    height: fit-content;
+    height: 25px;
+    width: 25px;
+    border-radius: 100%;
+    border: 1px solid gray;
+    background-color: white;
+    margin: auto 0;
+}
+.scrollboy{
+    width: 100%;
+    position: relative;
+    overflow: scroll;
+    margin: auto 10px;
+}
+.scrollboy::-webkit-scrollbar{
+    display: none;
+}
+.thescroll{
+    display: flex;
+    gap: 40px;
+    color: gray;
+}
+.icon1 img{
+    width: 25px;
+    color: gray;
+}
+.icon1 p{
+    font-size: 11px;
+}
+.filter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 100px;
+    /* border: 1px solid gray; */
+    box-shadow: 1px 1px 1px gray, -1px -1px 1px gray;
+    border-radius: 10px;
+    gap: 15px;
+    margin-left: 20px;
+}
+.filter p{
+    font-size: 15px;
+}
+.display{
+    height: 40px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 1px gray, -1px -1px 1px gray;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+.display p{
+    font-size: 14px;
+}
+.images{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    row-gap: 20px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+    padding: 0 40px;
+}
+
+.card1{
+    width: 280px;
+    height: 58vh;
+    border-radius: 20px;
+    cursor: pointer;
+    /* border: 3px solid maroon; */
+    /* overflow: hidden; */
+}
+@keyframes shake {
+    0% {
+      transform: translate(0);
+    }
+    25% {
+      transform: translate(-5px, 0);
+    }
+    50% {
+      transform: translate(5px, 0);
+    }
+    75% {
+      transform: translate(-5px, 0);
+    }
+    100% {
+      transform: translate(0);
+    }
+  }
+.card1:hover{
+    animation: shake 0.5s 10;
+}
+.card1 img{
+    width: 100%;
+    height: 250px;
+    border-radius: 20px;
+}
+.card1 h2{
+    font-size: 15.5px;
+    margin: 8px 0;
+}
+.card1 p{
+    margin: 5px 0;
+    color: gray;
+    font-size: 15px;
+}
+.card1 span{
+    font-weight: bold;
+    color: black;
+}
+.star{
+    display: flex;
+    justify-content: space-between;
+}
+.star i{
+    color: black;
+}
+.thug{
+  display: flex;
+  justify-content: center;
+  bottom: 0;
+  right: 45%;
+  bottom: 20px;
+  position: fixed;
+  text-align: center;
+}
+.thug button{
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    padding: 13px 40px;
+    border-radius: 10px;
+    border: none;
+    opacity: .9;
+    gap: 8px;
+}
+.end{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.end button{
+    padding: 13px 20px;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.end button:hover{
+    opacity: 1;
+}
+.habeeb{
+    background-color: #fafafa;
+    padding: 40px;
+}
+.ins ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: 530;
+    color: grey;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.chair{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 0;
+    cursor: pointer;
+}
+.chair h4{
+    font-size: 14px;
+}
+.chair p{
+    font-size: 14px;
+    color: gray;
+}
+.list{
+    width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 0;
+}
+.list ul li{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    column-gap: 20px;
+    color: grey;
+    margin: 13px 0;
+    font-size: 14px;
+}
+.list ul li:hover{
+    text-decoration: underline;
+}
+.list ul span{
+    font-weight: bold;
+    color: black;
+}
+.bars{
+    display: none;
+}
+@media (max-width: 600px) {
+   .left img{
+    display: none;
+   } 
+   .right{
+    display: none;
+   }
+   .center{
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    }
+    .center input{
+    padding: 15px;
+    width: 320px;
+    border-radius: 20px;
+    background: transparent;
+    box-shadow: 5px 5px 5px rgb(216, 216, 216), -5px -5px 5px rgb(216, 216, 216);
+    }
+    .center input::placeholder{
+        padding-left: 95px;
+        padding-bottom: 50px;
+        font-size: 12px;
+        font-weight: normal;
+    }
+    .center label,
+    .center button{
+        position: absolute;
+        cursor: pointer;
+    }
+    .center label{
+        top: 13px;
+        left: 35px;
+        color: gray;
+        padding: 5px 10px;
+        font-weight: normal;
+        border: none;
+        font-size: 12px;
+    }
+    .center button{
+        border: none;
+        background-color: white;
+        left: 45px;
+        top: 3px;
+        font-weight: bold;
+    }
+    .searchy{
+        position: absolute;
+        right: 284px;
+        top: 10px;
+        font-size: 20px;
+        border: none;
+        padding: 0;
+        background-color: transparent;
+        color: black;
+    }
+    .nav{
+        padding-bottom: 7px;
+    }
+    .icon{
+        margin: 8px 0; 
+    }
+    .caro{
+        width: 100%;
+        box-shadow: 0 2px 2px rgb(216, 216, 216);
+    }
+    hr{
+        display: none;
+    }
+    .display{
+        display: none;
+    }
+   .caro .scrollboy{
+    display: flex;
+    flex-wrap: wrap;
+   }
+   .caro button{
+    display: none;
+   }
+   .scrollboy .thescroll{
+    width: 100%;
+   }
+   .filter{
+    display: none;
+   }
+   .card1{
+    width: 500px;
+    height: 55vh;
+    border-radius: 20px;
+    cursor: pointer;
+    }
+    .card1 img{
+        width: 100%;
+        height: 350px;
+        border-radius: 20px;
+    }
+    .images {
+        padding: 0 35px 0 0;
+    }
+    .bars{
+        display: flex;
+        position: absolute;
+        right: 15px;
+        font-size: 20px;
+        border-radius: 45px;
+        top: 9px;
+        box-shadow: 1px 1px 2px gray, -1px -1px 2px gray;
+        padding: 8.5px;
+    }
+}

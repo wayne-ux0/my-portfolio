@@ -1,0 +1,74 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  background: #000020;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+  border: white 3px solid;
+  height: 200px;
+  width: 200px;
+  border-radius: 100%;
+  display: flex;
+  position: relative;
+  flex-wrap: wrap;
+  overflow: hidden;
+  background: wheat;
+  animation: awuna 2s infinite linear;
+}
+
+@keyframes awuna {
+  0%{
+    transform: rotate(0deg);
+    translate: -300px;
+  }
+
+  100%{
+    transform: rotate(360deg);
+    translate: 300px;
+  }
+
+
+
+}
+
+.box{
+  border: white solid 2px;
+  min-width: 96px;
+  height: 100px;
+  animation: ball .5s infinite linear;
+}
+
+@keyframes ball {
+  0%{
+    transform: rotate(0deg);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+.one{
+  background: brown;
+}
+
+.two{
+  background: green;
+}
+
+.three{
+  background: cyan;
+}
+
+.four{
+  background: magenta;
+}
+
+
